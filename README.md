@@ -26,8 +26,8 @@ Start with the schedule-and-cancel example: it goes through the whole flow and l
 
 ```bash
 # curl (needs jq)
-./curl/list-accounts.sh
-./curl/schedule-and-cancel.sh <account id>
+bash curl/list-accounts.sh
+bash curl/schedule-and-cancel.sh <account id>
 
 # Python 3.8+, standard library only
 python3 python/schedule_and_cancel.py <account id>
